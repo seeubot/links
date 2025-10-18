@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adult-Hub</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for a cleaner, neon/dark look */
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Deeper, more attractive radial background */
+            background: radial-gradient(circle at 50% 50%, #151c2c 0%, #080a10 100%);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #e5e7eb; /* Light text */
+            overflow: hidden;
+        }
+
+        /* Enhanced Card Design - Dark Glass/Cyberpunk Feel */
+        .card {
+            background-color: rgba(17, 24, 39, 0.85); /* Darker, slightly transparent background */
+            border: 2px solid #374151;
+            box-shadow: 
+                0 0 30px rgba(0, 0, 0, 0.7), /* Stronger central shadow */
+                0 0 5px rgba(236, 72, 153, 0.5); /* Subtle pink glow for accent */
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 
+                0 0 50px rgba(0, 0, 0, 0.9), 
+                0 0 15px rgba(236, 72, 153, 0.8);
+        }
+
+        /* Neon Telegram Button */
+        .button-telegram {
+            transition: all 0.3s ease;
+            background-color: #10b981; /* Emerald-500 */
+            text-shadow: 0 0 5px rgba(16, 185, 129, 0.8);
+            box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
+        }
+        .button-telegram:hover {
+            background-color: #059669; /* Emerald-600 */
+            transform: scale(1.03);
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.9);
+        }
+
+        /* Primary Domain Button */
+        .button-domain {
+            transition: all 0.3s ease;
+            background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%); /* Indigo/Violet Gradient */
+            text-shadow: 0 0 5px rgba(165, 180, 252, 0.8);
+            box-shadow: 0 0 10px rgba(99, 102, 241, 0.6);
+        }
+        .button-domain:hover {
+            transform: scale(1.03);
+            background: linear-gradient(90deg, #4f46e5 0%, #9333ea 100%);
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.9);
+        }
+
+        /* Pulsing Glow for the main title icon */
+        @keyframes pulse-glow {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.05); }
+        }
+        .icon-pulse {
+            animation: pulse-glow 2s infinite ease-in-out;
+            filter: drop-shadow(0 0 8px rgba(236, 72, 153, 0.8));
+        }
+    </style>
+</head>
+<body>
+
+    <main class="w-full max-w-lg p-8 sm:p-10 md:p-12 card rounded-3xl mx-4 text-center">
+        <!-- Header Section with new Icon -->
+        <header class="mb-10">
+            <!-- New Icon: Abstract Gateway/Portal (using Lucide style for cleaner look) -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-pink-500 mx-auto mb-4 icon-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <path d="M9 3v18"></path>
+                <path d="M15 3v18"></path>
+                <path d="M9 15h6"></path>
+                <path d="M9 9h6"></path>
+            </svg>
+            
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-wider">
+                Adult-Hub
+            </h1>
+            <p class="text-xl text-pink-400 mt-2 font-medium">
+                The Official Gateway
+            </p>
+        </header>
+
+        <!-- Instruction and Content -->
+        <div class="mb-10">
+            <p class="text-gray-300 mb-6 text-lg leading-relaxed">
+                You are one step away from the hub. Please choose your path: 
+                The live **Telegram Channel** for instant updates or the official **Active Domain** for main content.
+            </p>
+        </div>
+
+        <!-- Action Buttons (Responsive Layout) -->
+        <div class="flex flex-col space-y-5 sm:flex-row sm:space-y-0 sm:space-x-5">
+            
+            <!-- Telegram Button (Neon Green) -->
+            <a href="https://t.me/+oOdTY-zbwCY3MzA1" target="_blank" 
+               class="button-telegram flex-1 p-4 rounded-xl text-center text-xl font-bold uppercase text-white transition duration-300 flex items-center justify-center">
+                <!-- Telegram Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 mr-3" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.784 5.378l-15.01 6.004c-1.299.52-1.35 1.238-.216 1.543l3.322.951 8.243-5.143c.594-.37.954-.15.503.242l-6.837 6.13-.503 3.196c.477 0 .692-.224.954-.486l1.527-1.472 3.12 2.158c.57.313.987.15.216-.486l2.365-15.01c.427-2.678-1.543-3.693-3.265-1.954z"/>
+                </svg>
+                Join Telegram
+            </a>
+
+            <!-- Domain Button (Violet Gradient) -->
+            <a href="https://teluguxx.vercel.app" target="_blank" 
+               class="button-domain flex-1 p-4 rounded-xl text-center text-xl font-bold uppercase text-white transition duration-300 flex items-center justify-center">
+                <!-- Globe Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7 mr-3" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2a10 10 0 0 0-9.8 12.2l-.2.2.1.2 1.3 2.1L4 18l-1.5 2.5.5.5 2.1-1.3 2.1 1.3.2.1.2-.2A10 10 0 1 0 12 2zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zM6 10H4v2h2v-2zm4 0H8v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2z"/>
+                </svg>
+                Visit Domain
+            </a>
+        </div>
+
+        <!-- Footer / Context -->
+        <footer class="mt-10 pt-6 border-t border-gray-700/50 text-center text-sm text-gray-500">
+            <p>Official Domain: <span class="font-semibold text-blue-400">teluguxx.vercel.app</span></p>
+        </footer>
+    </main>
+
+</body>
+</html>
